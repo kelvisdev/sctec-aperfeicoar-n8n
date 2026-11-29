@@ -55,6 +55,12 @@ A aula 5 começa pelo que ficou da aula 4, como formulário, agendamento, HTTP R
 
 </details>
 
+## Guias extras
+
+Fluxos de apoio para o projeto, que não foram montados em aula.
+
+- [Aviso no Telegram](GUIAS/Aviso%20no%20Telegram). O n8n manda uma mensagem no seu Telegram quando chega um lead quente. Serve como integração externa do projeto.
+
 ## Como importar no seu n8n
 
 Abra a pasta do workflow, baixe o arquivo .json e, no seu n8n, crie um workflow novo. No menu de três pontinhos no canto superior direito escolha Import from File e selecione o arquivo
